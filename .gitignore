@@ -1,0 +1,41 @@
+
+# Python environment
+.venv/
+.venv_*/
+venv/
+venv_*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Downloaded datasets
+data/raw/*
+!data/raw/**/.gitkeep
+
+# Processed data
+data/processed/*
+
+# Generated models and vector indexes
+artifacts/models/*
+artifacts/vector_store/*
+
+# IDE settings
+.vscode/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db

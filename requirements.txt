@@ -1,0 +1,34 @@
+
+# ==========================================
+# NetSentinel - Core Dependencies
+# ==========================================
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# Data Processing
+numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Database
+sqlalchemy
+
+# Dashboard and Visualization
+streamlit
+plotly
+requests
+matplotlib
+seaborn
+
+# Testing and Code Quality
+pytest
+httpx
+ruff
