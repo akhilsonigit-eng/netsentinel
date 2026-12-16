@@ -1,0 +1,47 @@
+{
+    "project": "NetSentinel",
+    "dataset": "UNSW-NB15 official testing set",
+    "model": "Random Forest - all features",
+    "test_records": 82332,
+    "thresholds_evaluated": [
+        0.35,
+        0.4,
+        0.5
+    ],
+    "results": [
+        {
+            "threshold": 0.35,
+            "accuracy": 0.8636496137589272,
+            "precision": 0.8059931814103715,
+            "recall": 0.9908673784523074,
+            "f1_score": 0.8889196730719756,
+            "true_negatives": 26188,
+            "false_positives": 10812,
+            "false_negatives": 414,
+            "true_positives": 44918
+        },
+        {
+            "threshold": 0.4,
+            "accuracy": 0.8869212456881893,
+            "precision": 0.8401767838930231,
+            "recall": 0.9812935674578664,
+            "f1_score": 0.9052687274873319,
+            "true_negatives": 28538,
+            "false_positives": 8462,
+            "false_negatives": 848,
+            "true_positives": 44484
+        },
+        {
+            "threshold": 0.5,
+            "accuracy": 0.910435796531118,
+            "precision": 0.8821172585970847,
+            "recall": 0.9664916615194564,
+            "f1_score": 0.9223789473684211,
+            "true_negatives": 31145,
+            "false_positives": 5855,
+            "false_negatives": 1519,
+            "true_positives": 43813
+        }
+    ],
+    "note": "This is a final threshold audit. The official test dataset was previously used for baseline evaluation."
+}

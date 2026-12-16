@@ -1,0 +1,29 @@
+{
+    "algorithm": "RandomForestClassifier",
+    "random_state": 42,
+    "n_estimators": 100,
+    "max_depth": 15,
+    "min_samples_leaf": 2,
+    "validation_metrics": [
+        {
+            "Model": "Random Forest All Features",
+            "Accuracy": 0.9452507912971571,
+            "Precision": 0.9762204382729442,
+            "Recall": 0.9425195860739872,
+            "F1 Score": 0.9590740503900754,
+            "ROC AUC": 0.9923334098920895,
+            "Feature Count": 192,
+            "Training Time (seconds)": 10.775418200006243
+        },
+        {
+            "Model": "Random Forest Top 30",
+            "Accuracy": 0.9459066411930765,
+            "Precision": 0.9781094960396901,
+            "Recall": 0.9415978884745905,
+            "F1 Score": 0.9595064785365125,
+            "ROC AUC": 0.9927162192592901,
+            "Feature Count": 30,
+            "Training Time (seconds)": 14.003378199995495
+        }
+    ]
+}

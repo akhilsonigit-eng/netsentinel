@@ -1,0 +1,10 @@
+{
+    "model": "Isolation Forest",
+    "validation_records": 35069,
+    "threshold_selection_metric": "F1 Score",
+    "best_threshold": -0.1,
+    "best_f1_score": 0.667528765966431,
+    "best_precision": 0.9018754902659916,
+    "best_recall": 0.5298504336168252,
+    "best_false_positive_rate": 0.12285714285714286
+}

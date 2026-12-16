@@ -1,0 +1,48 @@
+{
+    "model": "Isolation Forest",
+    "dataset": "UNSW-NB15 Official Test Set",
+    "test_records": 82332,
+    "thresholds_evaluated": [
+        -0.1,
+        -0.05,
+        0.0
+    ],
+    "results": [
+        {
+            "threshold": -0.1,
+            "accuracy": 0.6776830394014478,
+            "precision": 0.7844021426625911,
+            "recall": 0.5717594635136327,
+            "f1_score": 0.6614098883572568,
+            "false_positive_rate": 0.19254054054054054,
+            "true_negative": 29876,
+            "false_positive": 7124,
+            "false_negative": 19413,
+            "true_positive": 25919
+        },
+        {
+            "threshold": -0.05,
+            "accuracy": 0.591216052081815,
+            "precision": 0.869493670886076,
+            "recall": 0.30305303097149916,
+            "f1_score": 0.44945364130079174,
+            "false_positive_rate": 0.05572972972972973,
+            "true_negative": 34938,
+            "false_positive": 2062,
+            "false_negative": 31594,
+            "true_positive": 13738
+        },
+        {
+            "threshold": 0.0,
+            "accuracy": 0.5639484040227372,
+            "precision": 0.9703740648379052,
+            "recall": 0.21459454689843818,
+            "f1_score": 0.3514641328106653,
+            "false_positive_rate": 0.008027027027027027,
+            "true_negative": 36703,
+            "false_positive": 297,
+            "false_negative": 35604,
+            "true_positive": 9728
+        }
+    ]
+}

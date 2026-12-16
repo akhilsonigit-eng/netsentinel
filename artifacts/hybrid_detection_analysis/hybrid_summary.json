@@ -1,0 +1,136 @@
+{
+    "dataset": "UNSW-NB15 Official Test Set",
+    "test_records": 82332,
+    "random_forest_threshold": 0.5,
+    "isolation_forest_thresholds": [
+        -0.1,
+        -0.05,
+        0.0
+    ],
+    "hybrid_strategies": [
+        "OR",
+        "AND"
+    ],
+    "results": [
+        {
+            "model": "Random Forest",
+            "accuracy": 0.910435796531118,
+            "precision": 0.8821172585970847,
+            "recall": 0.9664916615194564,
+            "f1_score": 0.9223789473684211,
+            "false_positive_rate": 0.15824324324324324,
+            "true_negative": 31145,
+            "false_positive": 5855,
+            "false_negative": 1519,
+            "true_positive": 43813
+        },
+        {
+            "model": "Isolation Forest (-0.10)",
+            "accuracy": 0.6776830394014478,
+            "precision": 0.7844021426625911,
+            "recall": 0.5717594635136327,
+            "f1_score": 0.6614098883572568,
+            "false_positive_rate": 0.19254054054054054,
+            "true_negative": 29876,
+            "false_positive": 7124,
+            "false_negative": 19413,
+            "true_positive": 25919
+        },
+        {
+            "model": "Hybrid OR (-0.10)",
+            "accuracy": 0.8495967546033134,
+            "precision": 0.7979491074819598,
+            "recall": 0.9732859789993823,
+            "f1_score": 0.8769391304347826,
+            "false_positive_rate": 0.3019459459459459,
+            "true_negative": 25828,
+            "false_positive": 11172,
+            "false_negative": 1211,
+            "true_positive": 44121
+        },
+        {
+            "model": "Hybrid AND (-0.10)",
+            "accuracy": 0.7385220813292523,
+            "precision": 0.9340943905463565,
+            "recall": 0.5649651460337068,
+            "f1_score": 0.7040824742268041,
+            "false_positive_rate": 0.048837837837837836,
+            "true_negative": 35193,
+            "false_positive": 1807,
+            "false_negative": 19721,
+            "true_positive": 25611
+        },
+        {
+            "model": "Isolation Forest (-0.05)",
+            "accuracy": 0.591216052081815,
+            "precision": 0.869493670886076,
+            "recall": 0.30305303097149916,
+            "f1_score": 0.44945364130079174,
+            "false_positive_rate": 0.05572972972972973,
+            "true_negative": 34938,
+            "false_positive": 2062,
+            "false_negative": 31594,
+            "true_positive": 13738
+        },
+        {
+            "model": "Hybrid OR (-0.05)",
+            "accuracy": 0.8934193266287713,
+            "precision": 0.8551361013425557,
+            "recall": 0.9709035559869408,
+            "f1_score": 0.9093501100195246,
+            "false_positive_rate": 0.20151351351351351,
+            "true_negative": 29544,
+            "false_positive": 7456,
+            "false_negative": 1319,
+            "true_positive": 44013
+        },
+        {
+            "model": "Hybrid AND (-0.05)",
+            "accuracy": 0.6082325219841617,
+            "precision": 0.9670690763625973,
+            "recall": 0.2986411365040148,
+            "f1_score": 0.4563550251976201,
+            "false_positive_rate": 0.01245945945945946,
+            "true_negative": 36539,
+            "false_positive": 461,
+            "false_negative": 31794,
+            "true_positive": 13538
+        },
+        {
+            "model": "Isolation Forest (0.00)",
+            "accuracy": 0.5639484040227372,
+            "precision": 0.9703740648379052,
+            "recall": 0.21459454689843818,
+            "f1_score": 0.3514641328106653,
+            "false_positive_rate": 0.008027027027027027,
+            "true_negative": 36703,
+            "false_positive": 297,
+            "false_negative": 35604,
+            "true_positive": 9728
+        },
+        {
+            "model": "Hybrid OR (0.00)",
+            "accuracy": 0.9079094398289851,
+            "precision": 0.8780140991748778,
+            "recall": 0.9671093267449042,
+            "f1_score": 0.9204106483036614,
+            "false_positive_rate": 0.1646216216216216,
+            "true_negative": 30909,
+            "false_positive": 6091,
+            "false_negative": 1491,
+            "true_positive": 43841
+        },
+        {
+            "model": "Hybrid AND (0.00)",
+            "accuracy": 0.56647476072487,
+            "precision": 0.9937506403032477,
+            "recall": 0.2139768816729904,
+            "f1_score": 0.3521318497812789,
+            "false_positive_rate": 0.0016486486486486486,
+            "true_negative": 36939,
+            "false_positive": 61,
+            "false_negative": 35632,
+            "true_positive": 9700
+        }
+    ]
+}

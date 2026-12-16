@@ -1,0 +1,24 @@
+[
+    {
+        "Model": "Random Forest All Features",
+        "Accuracy": 0.910435796531118,
+        "Precision": 0.8821172585970847,
+        "Recall": 0.9664916615194564,
+        "F1 Score": 0.9223789473684211,
+        "ROC AUC": 0.9842877139470714,
+        "Prediction Time (seconds)": 0.23606440000003204,
+        "Test Records": 82332,
+        "Feature Count": 192
+    },
+    {
+        "Model": "Random Forest Top 30",
+        "Accuracy": 0.909634164116018,
+        "Precision": 0.8823303870525083,
+        "Recall": 0.9645063090090885,
+        "F1 Score": 0.9215901186687182,
+        "ROC AUC": 0.9842888336143433,
+        "Prediction Time (seconds)": 0.2516227000160143,
+        "Test Records": 82332,
+        "Feature Count": 30
+    }
+]

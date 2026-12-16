@@ -1,0 +1,17 @@
+{
+    "model": "Isolation Forest",
+    "contamination": 0.01,
+    "training_records": 140272,
+    "normal_training_records": 44800,
+    "validation_records": 35069,
+    "accuracy": 0.46471242407824576,
+    "precision": 0.9805770318687536,
+    "recall": 0.21785579622103984,
+    "f1_score": 0.35650623885918004,
+    "false_positive_rate": 0.00919642857142857,
+    "anomaly_detection_rate": 0.21785579622103984,
+    "true_negative": 11097,
+    "false_positive": 103,
+    "false_negative": 18669,
+    "true_positive": 5200
+}

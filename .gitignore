@@ -1,5 +1,5 @@
 
-# Python environment
+# Python environments
 .venv/
 .venv_*/
 venv/
@@ -9,33 +9,49 @@ venv_*/
 __pycache__/
 *.py[cod]
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
+!.env.example
 
 # Logs
 logs/
 *.log
 
-# Downloaded datasets
+# Raw datasets
 data/raw/*
 !data/raw/**/.gitkeep
 
 # Processed data
 data/processed/*
 
-# Generated models and vector indexes
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained models and vector stores
 artifacts/models/*
 artifacts/vector_store/*
 
-# IDE settings
+# Large generated prediction files
+artifacts/**/*predictions.csv
+
+# IDE
 .vscode/
 
-# Testing and coverage
+# Testing
 .pytest_cache/
 .coverage
 htmlcov/
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
+# Local API test samples
+/artifacts/netsentinel_api_test.json
+/detect_request.json
+/normal_sample_request.json
+/sample_normal_request.json
+/sample_request.json
+/unsw_normal_verified.json
